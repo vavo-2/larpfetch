@@ -8,3 +8,4 @@ Release/
 *.ilk
 *.tlog
 *.lastbuildstate
+showcase.cpp
