@@ -1,5 +1,9 @@
 # larpfetch
 
+| Windows | Red Hat | Void Linux |
+| :---: | :---: | :---: |
+| ![winlarp](winlarp.gif) | ![redlarp](redlarp.gif) | ![voidlarp](voidlarp.gif) |
+
 simple C++17 system fetch with a spinning 3D voxel logo. no bloated graphics libraries everything is rendered straight in the terminal using half-blocks and truecolor
 
 logos are pulled directly from the fastfetch repo on github and cached locally so repeated runs start instantly
@@ -18,7 +22,7 @@ cl /std:c++17 /O2 /utf-8 /EHsc /DUNICODE /D_UNICODE FileName.cpp /Fe:"larpfetch.
 
 grab `larpfetch-linux-x64` from releases or compile from source (requires `g++` and `curl`/`wget`):
 ```bash
-git clone https://github.com
+git clone https://github.com/vavo-2/larpfetch.git
 cd larpfetch
 make install
 ```
