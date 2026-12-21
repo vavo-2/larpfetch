@@ -1,4 +1,7 @@
-* linguist-vendored
-*.cpp linguist-vendored=false
+Makefile linguist-vendored
+*.sh linguist-vendored
+*.ps1 linguist-vendored
+*.yml linguist-vendored
+*.rc linguist-vendored
 *.cpp linguist-detectable=true
 *.cpp linguist-language=C++
