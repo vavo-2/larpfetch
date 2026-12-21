@@ -18,7 +18,7 @@ cl /std:c++17 /O2 /utf-8 /EHsc /DUNICODE /D_UNICODE FileName.cpp /Fe:"larpfetch.
 
 grab `larpfetch-linux-x64` from releases or compile from source (requires `g++` and `curl`/`wget`):
 ```bash
-git clone https://github.com
+git clone https://github.com/vavo-2/larpfetch.git
 cd larpfetch
 make install
 ```
