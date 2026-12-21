@@ -1,0 +1,3 @@
+Makefile linguist-vendored
+.github/* linguist-vendored
+*.cpp linguist-language=C++
