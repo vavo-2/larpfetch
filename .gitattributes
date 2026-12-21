@@ -1,3 +1,4 @@
-Makefile linguist-vendored
-.github/* linguist-vendored
+* linguist-vendored
+*.cpp linguist-vendored=false
+*.cpp linguist-detectable=true
 *.cpp linguist-language=C++
