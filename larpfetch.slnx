@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="larpfetch.vcxproj" Id="1b386118-9363-4087-a6ac-bf7c352ba9ad" />
+</Solution>
